@@ -1,4 +1,4 @@
-# API
+
 ##Properties
 - **directory**. Working directory.
 - **name**. Name that will be used to save the image or the name of the loaded image.
