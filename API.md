@@ -7,7 +7,7 @@
 - **thumbInstance**. ColdFusion image variable that holds the thumbnail.
 
 ##Functions
-**`init( required string directory, required string name, boolean instantiate = false )`**
+**`init( required string directory, required string name, boolean instantiate )`**
 
 ####Description
 Component constructor, creates an instance of the component and loads an image if exists.
@@ -15,7 +15,7 @@ Component constructor, creates an instance of the component and loads an image i
 ####Arguments
 - **directory**: Full path of the working directory where the image will be saved or the image that will be manipulated lives.
 - **name**: Name of the image to load, or the name of the image to be saved when uploading including extension.
-- **instantiate**: (optional) It must be true if the image already exists in the server. 
+- **instantiate**: (optional) It must be true if the image already exists in the server. Defaults to *false*.
 
 **Returns**: An instance of the component, if the image already existed will be loaded in it. 
 
@@ -31,7 +31,7 @@ If you have a ColdFusion image in a variable that needs to be manipulated, load 
 **Returns**: Nothing
 
 ---
-**`resize( width = '', height = '', quality = 'highestQuality' )`**
+**`resize( width, height, quality )`**
 
 ####Description
 Resizes the loaded image. This is a wrapper of the `imageScaleToFit()` if only width is provided the width of the image will be fixed to this parameter value in pixels 
@@ -41,15 +41,15 @@ If only height is provided the height of the image will be fixed to this paramet
 ####Arguments
 - **width**: (Optional if height is provided). Integer value in pixels to resize the image width.
 - **height**: (Optional if width is provided). Integer value in pixels to resize the image height.
-- **quality**: (Optional) valid quality parameter of the *imageScaleToFit()* function.
+- **quality**: (Optional) valid quality parameter of the *imageScaleToFit()* function. Defaults to *highestQuality*
 
 **Returns**: Nothing
 
 ---
-**`save( string name = '',
-       string directory = '',
-       numeric quality = 1,
-       boolean overwrite = true )`**
+**`save( string name,
+         string directory,
+         numeric quality,
+         boolean overwrite )`**
 
 ####Description
 Writes the loaded image to disk.  The name of the saved image will be the one provided in the init constructor, but it can be changed if the
@@ -59,8 +59,8 @@ You can also change the name if the `setName()` function is called before callin
 ####Arguments
 - **name**. (Optional) Name to use when saving the image to disc.
 - **directory**. (Optional) Full path where the image will be saved.
-- **quality**. (Optional) Value Between 0 and 1
-- **overwrite**. (Optional) If true, the image will overwrite an existing file with the same name, if false throws an error.
+- **quality**. (Optional) Value Between 0 and 1. Defaults to 1
+- **overwrite**. (Optional) If true, the image will overwrite an existing file with the same name, if false throws an error. Defaults to *true*
 
 **Returns**: Nothing
 
