@@ -16,8 +16,10 @@ If you want to manipulate an existing image on the server, the full path to the 
 
 All examples will be written in cfscript, so to create an instance of the component
 
-    //Get the full path to the current template and add the images directory to it
-    dir = getDirectoryFromPath( getCurrentTemplatePath() ) & 'images/';
-    myInstance = new cf_imagen( dir, 'myFile.jpg' )
-    
+```cfc
+//Get the full path to the current template and add the images directory to it
+dir = getDirectoryFromPath( getCurrentTemplatePath() ) & 'images/';
+//Create the object
+myInstance = new cf_imagen( dir, 'myFile.jpg' )
+```    
 Refer to the examples folder in repository to see the code or visit here to check live working examples http://elangelito.mx/examples/cf_imagen/
