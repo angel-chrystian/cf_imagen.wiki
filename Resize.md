@@ -2,7 +2,7 @@
 
 Asumption: There is an image at this full path */wwwroot/sites/mySite/images/sampleImage.jpg* and it has a width of 600px and a height of 400px
 
-- Resize the image to fit in a width container of 450px and save it with different name.
+- Resize the image to fit in a container of width 450px and save it with different name.
 
    ```cfc
    //directory where the file lives
