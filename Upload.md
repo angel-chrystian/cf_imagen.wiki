@@ -1,6 +1,6 @@
 ##Use Cases
 
-Asumption: The submitted form has a file field named *image*
+Assumption: The submitted form has a file field named *image*
 
 - Upload an image and save it with a custom name in server keeping the original size.
 
