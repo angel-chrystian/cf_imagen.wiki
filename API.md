@@ -165,7 +165,7 @@ createImageWatermark( required string watermark,
 ####Description
 Takes the full path of an imaged saved on the server and pastes it on the loaded image at a designated vertical and horizontal position, the resulting merged
 image can be resized and saved in a different path with different name.  
-For ColdFusion only, you can set a transparent color in the watermark, this is useful when you whant for watermark an image with a white background and you
+For ColdFusion only, you can set a transparent color in the watermark, this is useful when you want for watermark an image with a white background and you
 want to get ride of it.
 
 ####Arguments
